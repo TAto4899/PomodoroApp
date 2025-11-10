@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Pomodoro Timer</string>
+    <string name="start">Iniciar</string>
+    <string name="pause">Pausar</string>
+    <string name="resume">Reanudar</string>
+    <string name="reset">Reiniciar</string>
+    <string name="work_session">Sesión de Trabajo</string>
+    <string name="short_break">Descanso Corto</string>
+    <string name="long_break">Descanso Largo</string>
+    <string name="pomodoros_completed">Pomodoros Completados</string>
+    <string name="statistics">Estadísticas</string>
+    <string name="settings">Configuración</string>
+    <string name="widget_description">Widget de Pomodoro Timer con controles rápidos</string>
+    <string name="play_pause">Reproducir/Pausar</string>
+</resources>
